@@ -1,0 +1,10 @@
+[MESSAGES CONTROL]
+
+# disable
+# R0903 - too-few-public-methods
+# R0902 - too-many-instance-attributes
+# W0718 - broad-exception-caught
+disable=R0903,R0902,W0718
+
+[TYPECHECK]
+generated-members=cv2.*

@@ -1,0 +1,9 @@
+# application packages
+numpy
+opencv-python
+
+--extra-index-url https://download.pytorch.org/whl/cu130
+torch==2.14.1+cu130
+
+# development packages
+pylint
